@@ -1,0 +1,4 @@
+tipo_linha,norte,sul,leste,oeste,centro_oeste,centro_sul,indefinida,total,ano_referencia
+Troncal,6,0,4,0,0,0,0,10,2014
+Alimentadora,29,2,26,9,6,1,0,73,2014
+Radial,33,19,12,22,12,6,0,104,2014

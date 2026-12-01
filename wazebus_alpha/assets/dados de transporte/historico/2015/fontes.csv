@@ -1,0 +1,3 @@
+id,arquivo,informacao,volume,pagina_impressa,pagina_pdf,ano_documento,observacao
+F001,empresas.csv,Empresas e frota,I,29,,2015,Tabela de transporte coletivo
+F002,linhas_por_regiao.csv,Distribuicao regional,I,33,,2015,Tabela de tipologia

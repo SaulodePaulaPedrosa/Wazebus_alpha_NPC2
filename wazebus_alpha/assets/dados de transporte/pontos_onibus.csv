@@ -1,0 +1,351 @@
+﻿id_ponto;nome;latitude;longitude;bairro;tipo;fonte;linhas_referenciadas;status_validacao;observacoes;id_moovit;url_moovit;precisao;fonte_coordenada
+T001;Terminal Matriz;-3.13581;-60.02606;Centro;terminal_integracao;"OpenStreetMap/Mapcarta (referência geográfica geral); plataformas identificadas no Moovit";;referencial_pendente_conferencia;Ponto único de referência do Terminal Matriz. As cores das plataformas foram transferidas para plataformas_terminal.csv e devem ser anunciadas na orientação do trajeto. A coordenada não representa uma posição individual de embarque.;;;referencial;Mapcarta/OpenStreetMap way 648879670 (referência geral do Terminal Matriz)
+P008;Ponto Praça Nove de Novembro;;;Centro;ponto_de_onibus;Moovit (referência secundária);;referencia_publica_coordenada_pendente;"Ponto listado pelo Moovit; confirmar localização e linhas.";;;;
+P011;Parada em frente ao Skeik Club - Av. Getúlio Vargas;;;Centro;parada_com_abrigo;Prefeitura de Manaus / IMMU (23-08-2025);;referencia_publica_coordenada_pendente;"Prefeitura informa revitalização da parada; coordenada deve ser marcada no mapa.";;;;
+T003;Terminal Embarque Metropolitano;-3.1034734;-60.0668047;;terminal_integracao;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM node 2386448245
+T004;Ponto final 608/609;-3.1162236;-59.9898895;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM node 2977550083
+T005;Ponto inicial L. 507/605/606;-3.1014959;-59.9995374;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM node 2979677250
+T006;Terminal L. 102;-3.1091136;-60.046666;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM node 3003189442
+T008;Terminal de Ônibus;-3.1260703;-59.9380141;;terminal_integracao;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM node 4032931022
+T011;Entrada Nilton Lins;-3.0539545;-60.0057399;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM node 5286079121
+T012;Terminal Desembarque Metropolitano;-3.1032493;-60.0662871;;terminal_integracao;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM node 6088805853
+T013;Terminal de ônibus;-3.0856495;-59.9771218;;terminal_integracao;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 197676766
+T015;Terminal Rodoviário de Manaus;-3.0746493;-60.0254798;;estacao;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 496534317
+T016;Plataforma A;-3.1271078;-60.0054959;;plataforma;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 496550876
+T017;Plataforma B;-3.127234;-60.0054995;;plataforma;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 496550877
+T018;418,422,042;-3.0141689;-59.970894;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 584582156
+T020;Terminal Cachoeirinha - 2;-3.1271657;-60.0054954;;plataforma;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 648886823
+T021;Terminal São José - 5;-3.0749262;-59.9545179;;terminal_integracao;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 648890944
+T022;Terminal Cidade Nova - T3;-3.0316731;-59.9855454;;terminal_integracao;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 651613588
+T023;Terminal Jorge Teixeira - T4;-3.0353066;-59.9443656;;terminal_integracao;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 651614152
+T024;Terminal Shopping ViaNorte;-3.0006483;-60.0027271;;terminal_integracao;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 674093755
+T025;Terminal de Ônibus;-3.0311744;-60.0460839;;terminal_integracao;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 674097599
+T026;Santos Dumont (Estação de Transferência);-3.0550614;-60.0253611;;estacao;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 856890340
+T028;Arena (Estação de Transferência);-3.0809689;-60.0267719;;estacao;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 856890344
+T030;Terminal Lago Azul (T6) - A;-2.9693098;-59.9990236;;plataforma;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 870867652
+T031;Terminal Lago Azul (T6) - B;-2.9694361;-59.9989358;;plataforma;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 870867653
+T032;Terminal Lago Azul (T6) - C;-2.9695311;-59.9988161;;plataforma;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 870867654
+T033;Terminal Lago Azul (T6) - D;-2.969628;-59.9987041;;plataforma;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 870867655
+T034;Paque das Nações (Estação de Transferência);-3.042182;-60.00962;;estacao;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 874219816
+T036;Manôa (Integração Tarifada);-3.0369344;-60.0024305;;estacao;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 874224228
+T037;Terminal Constantino Nery (T1) - Plataforma A;-3.1234853;-60.0266913;;plataforma;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 887292661
+T038;Terminal Constantino Nery (T1) - Plataforma B;-3.1222209;-60.0266508;;plataforma;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 887292662
+T039;Estação de Ônibus do Bairro da Paz;-3.062347;-60.0344066;;estacao;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir nome e posição.";;;referencial;OSM way 1002132812
+OSM542037316;Parada sem nome;-3.1040704;-60.0176318;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 542037316
+OSM860274488;Parada sem nome;-3.0775908;-59.9974755;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 860274488
+OSM1168495162;Parada sem nome;-3.0359348;-59.9567294;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 1168495162
+OSM1477470818;Parada sem nome;-3.078966;-59.9745137;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 1477470818
+OSM1776783273;Parada sem nome;-3.0705097;-60.0467767;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 1776783273
+OSM1778734574;Parada sem nome;-3.0768558;-60.0082667;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 1778734574
+OSM1811932833;Parada sem nome;-3.0997211;-60.0645979;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 1811932833
+OSM1811932839;Terminal Bairro Compensa;-3.101489;-60.0690311;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 1811932839
+OSM1811932840;Viação São Pedro - Garagem 2;-3.1008087;-60.0694978;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 1811932840
+OSM1811932841;Parada sem nome;-3.1011655;-60.0683678;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 1811932841
+OSM1811932842;Parada sem nome;-3.1003587;-60.0654101;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 1811932842
+OSM1811932843;Parada sem nome;-3.1016208;-60.0654495;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 1811932843
+OSM1811932855;Parada sem nome;-3.0980212;-60.0671071;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 1811932855
+OSM1811932857;Parada sem nome;-3.0975873;-60.067252;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 1811932857
+OSM1811932860;Parada sem nome;-3.0999817;-60.0667048;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 1811932860
+OSM1912786666;Parada sem nome;-3.0754125;-59.9931176;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 1912786666
+OSM1912791080;Ponto de ônibus;-3.0809004;-59.9903308;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 1912791080
+OSM2358735549;Parada de Onibus;-3.0157108;-60.0293586;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 2358735549
+OSM2358742217;Parada sem nome;-3.0161489;-60.0293046;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 2358742217
+OSM2668683521;Parada sem nome;-3.0600636;-60.0196056;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 2668683521
+OSM2670890979;Parada 1;-3.1046306;-59.9814633;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 2670890979
+OSM2671283486;Parada sem nome;-3.0602239;-60.0195964;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 2671283486
+OSM2671283490;Parada sem nome;-3.0601528;-60.0191773;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 2671283490
+OSM2957473535;Parada sem nome;-3.0444319;-59.9259187;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 2957473535
+OSM2967589721;Parada sem nome;-3.1211911;-59.9571435;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 2967589721
+OSM2977985968;Parada Faculdade de Direito - Desembarque;-3.0911781;-59.9647588;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 2977985968
+OSM3107910597;Parada sem nome;-3.0539383;-59.9639844;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3107910597
+OSM3107957077;Parada sem nome;-3.0482306;-59.9659719;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3107957077
+OSM3107957082;Parada sem nome;-3.0475288;-59.9661141;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3107957082
+OSM3107986380;Parada sem nome;-3.0465485;-59.9719399;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3107986380
+OSM3107986383;Parada sem nome;-3.0450165;-59.9670529;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3107986383
+OSM3107986385;Parada sem nome;-3.0458843;-59.9702662;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3107986385
+OSM3107986388;Parada sem nome;-3.0448183;-59.9662026;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3107986388
+OSM3107986390;Parada sem nome;-3.045287;-59.9671065;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3107986390
+OSM3107986396;Parada sem nome;-3.0453111;-59.968394;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3107986396
+OSM3107986398;Parada sem nome;-3.0459003;-59.9698263;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3107986398
+OSM3107986399;Parada sem nome;-3.0463584;-59.9716529;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3107986399
+OSM3107986401;Parada sem nome;-3.0450138;-59.9678817;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3107986401
+OSM3107998960;Parada sem nome;-3.0490475;-59.9722054;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3107998960
+OSM3107998961;Parada sem nome;-3.0484743;-59.972318;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3107998961
+OSM3108020441;Parada sem nome;-3.0500867;-59.9754536;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3108020441
+OSM3108020445;Parada sem nome;-3.0488787;-59.9753731;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3108020445
+OSM3108045817;Parada sem nome;-3.0488493;-59.9772533;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3108045817
+OSM3108045823;Parada sem nome;-3.0494278;-59.9778756;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3108045823
+OSM3108082081;Parada sem nome;-3.0423086;-59.9639522;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3108082081
+OSM3108173676;Parada sem nome;-3.0468351;-59.962072;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3108173676
+OSM3108173678;Parada sem nome;-3.0477297;-59.9639201;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3108173678
+OSM3108173680;Parada sem nome;-3.0479547;-59.9640595;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3108173680
+OSM3108173681;Parada sem nome;-3.0472449;-59.9627587;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3108173681
+OSM3108206343;Parada sem nome;-3.0445504;-59.9596661;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3108206343
+OSM3108206350;Parada sem nome;-3.0450111;-59.9599477;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3108206350
+OSM3108207274;Parada sem nome;-3.0444942;-59.9580997;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3108207274
+OSM3108207275;Parada sem nome;-3.0452227;-59.9575954;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3108207275
+OSM3108219110;Parada sem nome;-3.0448986;-59.9544975;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3108219110
+OSM3109937106;Parada sem nome;-3.0496233;-59.951601;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3109937106
+OSM3115311987;Parada sem nome;-3.0499602;-59.9573895;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3115311987
+OSM3115355850;Parada sem nome;-3.0490814;-59.9565316;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3115355850
+OSM3115359277;Parada sem nome;-3.0506188;-59.9548123;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3115359277
+OSM3115359281;Parada sem nome;-3.0507099;-59.9547962;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3115359281
+OSM3115424397;Parada sem nome;-3.0479431;-59.951253;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3115424397
+OSM3115424399;Parada sem nome;-3.0483743;-59.9510652;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3115424399
+OSM3115442547;Parada sem nome;-3.0484574;-59.9497804;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3115442547
+OSM3115458446;Parada sem nome;-3.0428488;-59.9522318;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 3115458446
+OSM4086836930;Ponto de ônibus;-3.0816778;-60.013743;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086836930
+OSM4086836931;Parada sem nome;-3.0832701;-60.0138619;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086836931
+OSM4086862526;Parada sem nome;-3.0836164;-60.013518;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086862526
+OSM4086862527;Parada sem nome;-3.086393;-60.0116947;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086862527
+OSM4086868278;Ponto de ônibus;-3.0853858;-60.0105687;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086868278
+OSM4086870261;Parada sem nome;-3.0891231;-60.0153594;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086870261
+OSM4086870699;Ponto de ônibus;-3.0833292;-60.0078174;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086870699
+OSM4086870700;Ponto de ônibus;-3.083452;-60.0077838;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086870700
+OSM4086871032;Parada sem nome;-3.0787784;-60.0090004;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086871032
+OSM4086894321;Parada sem nome;-3.0657306;-60.0023921;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086894321
+OSM4086896659;Ponto de ônibus;-3.0689705;-60.0052258;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086896659
+OSM4086896981;Ponto de ônibus;-3.0626085;-60.0010256;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086896981
+OSM4086896982;Ponto de ônibus;-3.0603694;-60.003555;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086896982
+OSM4086898012;Ponto de ônibus;-3.0604016;-59.9976112;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086898012
+OSM4086903781;Ponto de ônibus;-3.0685918;-60.0046931;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086903781
+OSM4086910555;Ponto de ônibus;-3.053871;-59.9932877;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086910555
+OSM4086910556;Ponto de ônibus;-3.0503221;-59.9932708;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086910556
+OSM4086910557;Ponto de ônibus;-3.0503282;-59.9931321;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4086910557
+OSM4088461040;Ponto de ônibus;-3.1067088;-60.0079318;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4088461040
+OSM4104761736;Parada sem nome;-3.10909;-60.0518357;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4104761736
+OSM4104761737;Ponto de ônibus;-3.1069539;-60.0533658;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4104761737
+OSM4107490519;Praça Domingos Russo C/B;-3.1051294;-60.0239335;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107490519
+OSM4107497189;Praça Domingos Russo B/C;-3.1053463;-60.0241323;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107497189
+OSM4107497190;Manaus Plaza Shopping C/B;-3.097575;-60.0240506;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107497190
+OSM4107499060;Parque Des. David Antônio C/B;-3.0880469;-60.0241523;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107499060
+OSM4107499061;Parque Des. David Antônio B/C;-3.0876809;-60.0243935;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107499061
+OSM4107505317;Reitoria UEA C/B;-3.0841565;-60.0242041;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107505317
+OSM4107505318;Andrade Gutierrez B/C;-3.0834253;-60.0244858;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107505318
+OSM4107506120;Bosque Clube B/C;-3.097158;-60.0267685;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107506120
+OSM4107506646;Carrefour Flores C/B;-3.0780474;-60.0243165;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107506646
+OSM4107506647;Via Marconi B/C;-3.0781517;-60.0254004;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107506647
+OSM4107506648;Rodoviária C/B;-3.0752644;-60.0247513;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107506648
+OSM4107508120;Acesso Fametro B/C;-3.0954981;-60.0242379;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107508120
+OSM4107509102;Atlantic Tower C/B;-3.1004201;-60.0239741;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107509102
+OSM4107509103;Parque Ponte dos Bilhares B/C;-3.1018517;-60.0242006;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107509103
+OSM4107509766;China In Box B/C;-3.0986947;-60.0242286;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107509766
+OSM4107513690;IGA - Instituto de Gastronomia C/B;-3.110241;-60.0235562;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107513690
+OSM4107516807;Parada sem nome;-3.1105446;-60.0267039;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107516807
+OSM4107516808;Parada sem nome;-3.1094494;-60.0265331;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107516808
+OSM4107516810;Parada sem nome;-3.1046837;-60.0264583;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107516810
+OSM4107519076;Estação Bilhares;-3.1006791;-60.0265209;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107519076
+OSM4107519077;Millennium Shopping C/B;-3.0995435;-60.02645;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107519077
+OSM4107521739;Fametro C/B;-3.0961296;-60.026496;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107521739
+OSM4107521869;Estação Tocantins;-3.09422;-60.0266352;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107521869
+OSM4107521870;Estação Chapada;-3.0902569;-60.0266129;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107521870
+OSM4107525000;Comissao Municipal de Licitação C/B;-3.0892726;-60.0264505;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107525000
+OSM4107525001;UBS José Rayol dos Santos B/C;-3.0877668;-60.026712;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107525001
+OSM4107525075;Arena da Amazônia C/B;-3.0843435;-60.0264978;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107525075
+OSM4107526020;Estação Pedro Teixeira/HEMOAM;-3.0860635;-60.0265973;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107526020
+OSM4107528048;Estação Flores;-3.0766057;-60.0266242;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107528048
+OSM4107532692;Afeam C/B;-3.0751821;-60.0265002;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107532692
+OSM4107534623;Parada Farmabem Torquato;-3.0638393;-60.024966;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107534623
+OSM4107535478;Parada Frigelo;-3.0682532;-60.0249338;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107535478
+OSM4107535479;Estação Paz;-3.0671899;-60.0250974;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107535479
+OSM4107537909;Parada Residencial Parque São Miguel;-3.0657463;-60.0252637;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107537909
+OSM4107538694;Parada Conjunto Residencial João Bosco;-3.0609348;-60.0253238;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107538694
+OSM4107538695;Parada Denizard Rivail;-3.0590316;-60.0250116;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107538695
+OSM4107538696;Estação Santos Dumont;-3.0565273;-60.0252235;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107538696
+OSM4107540597;Av. Torquato Tapajós 18;-3.041673;-60.02525;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107540597
+OSM4107541703;Ponto de ônibus;-3.0461512;-60.0248326;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107541703
+OSM4107543933;Parada TPV;-3.0515653;-60.0248764;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107543933
+OSM4107543934;Parada TPV;-3.050517;-60.0252288;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107543934
+OSM4107544723;Ponto de ônibus;-3.043619;-60.0247817;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107544723
+OSM4107545709;Ponto de ônibus;-3.0332761;-60.0198146;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107545709
+OSM4107545710;Ponto de ônibus;-3.0288729;-60.0180771;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107545710
+OSM4107545711;Ponto de ônibus;-3.0277164;-60.0191115;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107545711
+OSM4107546805;Ponto de ônibus;-3.0234616;-60.0228531;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4107546805
+OSM4108340550;Parada sem nome;-3.0786003;-60.0091192;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4108340550
+OSM4108341169;Parada sem nome;-3.0810568;-60.0065452;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4108341169
+OSM4108342770;Ponto de ônibus;-3.0818091;-60.0065382;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4108342770
+OSM4108346492;Parada sem nome;-3.0783616;-60.0117686;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4108346492
+OSM4123881492;Parada sem nome;-3.0909207;-60.0179962;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4123881492
+OSM4123881493;Parada sem nome;-3.0914083;-60.0172821;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4123881493
+OSM4123883048;Ponto de ônibus;-3.0914872;-60.012697;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4123883048
+OSM4123887886;Escola Normal Superior B/C;-3.0931391;-60.0229869;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4123887886
+OSM4123887887;Amazonas Shopping C/B;-3.0933784;-60.0231349;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4123887887
+OSM4133681941;Ponto de ônibus;-3.0945359;-60.0580594;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4133681941
+OSM4136722537;Ponto de ônibus;-3.0932919;-60.0327722;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4136722537
+OSM4136741034;Parada sem nome;-3.0897122;-60.0386238;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4136741034
+OSM4622762898;Parada sem nome;-3.0626532;-60.1033471;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4622762898
+OSM4758893444;Parada sem nome;-3.0776076;-59.9936046;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4758893444
+OSM4758893445;Parada sem nome;-3.0823131;-59.9924343;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4758893445
+OSM4758893446;Parada sem nome;-3.0893547;-59.9881029;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4758893446
+OSM4760772110;TV UFAM/ADUA - B/C;-3.0969136;-59.9758005;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4760772110
+OSM4781572425;Parada sem nome;-3.0802478;-60.0324889;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4781572425
+OSM4849679836;Parada sem nome;-2.9838729;-60.0682647;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4849679836
+OSM4853780221;TV UFAM/ADUA C/B;-3.0971979;-59.9762516;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4853780221
+OSM4882329709;Parada sem nome;-3.078514;-60.0558061;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882329709
+OSM4882329710;Parada sem nome;-3.0784122;-60.0552938;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882329710
+OSM4882329711;Parada Igreja Universal;-3.0787176;-60.0570157;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882329711
+OSM4882329712;Parada Igreja Universal;-3.0786399;-60.0571981;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882329712
+OSM4882329713;Parada sem nome;-3.0785416;-60.0534143;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882329713
+OSM4882329714;Parada sem nome;-3.0784471;-60.053604;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882329714
+OSM4882329715;Parada sem nome;-3.0785006;-60.0517184;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882329715
+OSM4882329716;Parada sem nome;-3.0785871;-60.0519549;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882329716
+OSM4882329717;Parada sem nome;-3.0785507;-60.0503339;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882329717
+OSM4882329718;Parada sem nome;-3.0785167;-60.0498677;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882329718
+OSM4882329719;Parada sem nome;-3.0778873;-60.0494492;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882329719
+OSM4882329720;Parada sem nome;-3.0776757;-60.0493795;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882329720
+OSM4882329821;Parada sem nome;-3.0765079;-60.0494465;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882329821
+OSM4882329822;Parada sem nome;-3.0760071;-60.0493285;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882329822
+OSM4882329823;Parada Aceso Av. Desembargador João Machado;-3.0726458;-60.0492695;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882329823
+OSM4882329824;Parada Avenida João Paulo I;-3.0727797;-60.0493849;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882329824
+OSM4882366037;Parada Faculdade Estácio;-3.0915419;-60.0267118;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882366037
+OSM4882366045;Millennium Shopping B/C;-3.0998937;-60.0266172;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882366045
+OSM4882366046;Parada sem nome;-3.1047258;-60.0266577;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882366046
+OSM4882366071;Estação Olímpico;-3.1150454;-60.0266527;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882366071
+OSM4882366072;Parada sem nome;-3.1150521;-60.0267252;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882366072
+OSM4882366073;Parada sem nome;-3.1144893;-60.0265074;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882366073
+OSM4882366088;Praça da Saudade;-3.1270938;-60.0261812;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882366088
+OSM4882366098;Colégio Militar;-3.1306875;-60.0266177;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882366098
+OSM4882366109;Parada Colégio Dom Bosco;-3.1322559;-60.0266013;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882366109
+OSM4882371244;Parada Avenida Floriano Peixoto;-3.1377997;-60.0232975;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882371244
+OSM4882371263;Parada Edifício Garagem;-3.1373883;-60.0220396;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882371263
+OSM4882371264;Parada Praça Gonçalves Dias;-3.1354126;-60.020476;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882371264
+OSM4882371271;Parada Colégio Santa Dorotéia;-3.13265;-60.020539;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882371271
+OSM4882371272;Parada Rua 24 de Maio;-3.1311877;-60.0205082;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882371272
+OSM4882371273;Parada Hospital Beneficente Portuguesa;-3.1302919;-60.0204934;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882371273
+OSM4882371293;Parada Cheik Clube;-3.1283629;-60.0205064;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882371293
+OSM4882371294;Imprensa Oficial;-3.1259205;-60.0224118;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882371294
+OSM4882371295;Sebrae;-3.1258928;-60.0230036;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882371295
+OSM4882371306;Fórum Trabalhista C/B;-3.1251106;-60.0250132;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882371306
+OSM4882371307;Parada IFAM Reitoria;-3.1196815;-60.0250728;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882371307
+OSM4882385981;Cervejaria Amazônia B/C;-3.0790886;-60.0267254;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882385981
+OSM4882385982;Cervejaria Amazônia C/B;-3.0788984;-60.026484;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882385982
+OSM4882386233;Afeam B/C;-3.0757376;-60.0267117;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882386233
+OSM4882386234;Rodoviária B/C;-3.0759974;-60.0260054;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882386234
+OSM4882386255;Parada Ramsons - Centro de Distribuição;-3.0707785;-60.0259411;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882386255
+OSM4882386301;Parada sem nome;-3.0500924;-60.0250347;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882386301
+OSM4882462546;Acesso ao Campus Universitário;-3.1008456;-59.9819374;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882462546
+OSM4882462548;Universidade Federal do Amazonas;-3.1010014;-59.9828251;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882462548
+OSM4882610883;Bosque da Resistência;-3.1008346;-59.9828179;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882610883
+OSM4882612022;Setor Sul B/C;-3.0998351;-59.9746475;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882612022
+OSM4882612023;Setor Sul C/B;-3.1002442;-59.9746594;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882612023
+OSM4882612026;Parada Faculdade de Estudos Socais - Desembarque;-3.0925303;-59.9619537;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882612026
+OSM4882612039;Setor Norte;-3.0898497;-59.9624242;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4882612039
+OSM4884198603;Ponto de ônibus;-3.1473234;-59.9990661;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4884198603
+OSM4886755961;Parada sem nome;-3.0713006;-60.0069958;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4886755961
+OSM4886755962;Parada sem nome;-3.0721066;-60.007029;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4886755962
+OSM4886755963;Parada sem nome;-3.0748074;-60.0089226;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4886755963
+OSM4886755970;Parada sem nome;-3.0803416;-60.0127023;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4886755970
+OSM4997983060;Parada sem nome;-2.9228496;-59.9972782;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 4997983060
+OSM5035226396;Parada sem nome;-3.0452122;-60.0153084;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5035226396
+OSM5035231287;Estação Futuro;-3.0506674;-60.025079;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5035231287
+OSM5035232111;Parada sem nome;-3.0464577;-60.0209078;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5035232111
+OSM5037490368;Parada sem nome;-2.9964949;-60.0312292;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5037490368
+OSM5037582210;Parada sem nome;-3.0781371;-60.011564;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5037582210
+OSM5039548973;Parada sem nome;-3.044022;-59.97769;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5039548973
+OSM5039552477;Parada sem nome;-3.0484276;-59.9827636;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5039552477
+OSM5041550727;Parada sem nome;-3.0605962;-60.0034882;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5041550727
+OSM5244579048;Parada sem nome;-3.0395961;-60.0059208;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5244579048
+OSM5258866338;Parada sem nome;-3.1145821;-60.011135;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5258866338
+OSM5258866349;Parada sem nome;-3.1154333;-60.00907;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5258866349
+OSM5286066621;Acesso Conjunto Manôa C/B;-3.0355259;-60.0011499;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5286066621
+OSM5374093644;Parada sem nome;-3.0100356;-59.990875;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5374093644
+OSM5374115079;Parada sem nome;-3.0105361;-59.9911484;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5374115079
+OSM5520730725;Estação das linhas 601/610/612;-3.1056596;-59.9908822;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5520730725
+OSM5646390002;Parada sem nome;-3.0670971;-60.0968882;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5646390002
+OSM5646390003;Parada sem nome;-3.065325;-60.0991621;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5646390003
+OSM5646390004;Parada sem nome;-3.0627325;-60.1030742;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5646390004
+OSM5859858509;Atlético Rio Negro Clube;-3.1269611;-60.0266814;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5859858509
+OSM5995715573;Parada sem nome;-2.9949321;-60.0201827;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5995715573
+OSM5995715574;Parada sem nome;-2.9949419;-60.0203222;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 5995715574
+OSM6044302491;Parada sem nome;-2.9699103;-60.0008212;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6044302491
+OSM6081245040;Unip C/B;-3.080958;-60.024142;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6081245040
+OSM6081245041;Posto São Pedro B/C;-3.1105559;-60.0237531;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6081245041
+OSM6081245042;Mercado Dorval Porto C/B;-3.1135046;-60.0235117;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6081245042
+OSM6081245047;Subestação Seringal Mirim B/C;-3.1140697;-60.0237048;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6081245047
+OSM6081245048;Praça Santos Dumont C/B;-3.118055;-60.0218649;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6081245048
+OSM6081245049;Banco Santander B/C;-3.1188745;-60.0237504;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6081245049
+OSM6081245050;Acesso Rua Japurá B/C;-3.1215126;-60.0237075;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6081245050
+OSM6081245051;Sede Greenpeace C/B;-3.1211912;-60.02102;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6081245051
+OSM6081245052;Prodimagem/Hospital Rio Negro;-3.1242589;-60.0225645;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6081245052
+OSM6088842106;Parada sem nome;-3.0755499;-60.056954;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6088842106
+OSM6088842107;Parada sem nome;-3.0755314;-60.0559927;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6088842107
+OSM6088842108;Parada sem nome;-3.0753315;-60.0560266;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6088842108
+OSM6088842109;Parada sem nome;-3.0756545;-60.053759;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6088842109
+OSM6088842110;Parada sem nome;-3.0757776;-60.0536141;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6088842110
+OSM6088842111;Parada sem nome;-3.0756483;-60.0513588;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6088842111
+OSM6088842112;Parada sem nome;-3.0757499;-60.0512233;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6088842112
+OSM6088842113;Parada sem nome;-3.0753038;-60.0588981;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6088842113
+OSM6088842114;Parada sem nome;-3.0753838;-60.0590584;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6088842114
+OSM6587994972;Parada sem nome;-3.019071;-60.0270566;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6587994972
+OSM6587994973;Parada sem nome;-3.0191505;-60.0272245;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 6587994973
+OSM8181488619;Parada sem nome;-3.1004931;-60.0136193;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 8181488619
+OSM8557521513;Parada sem nome;-3.1068307;-60.026785;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 8557521513
+OSM8557521514;Parada sem nome;-3.1069285;-60.0266334;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 8557521514
+OSM9249097635;Parada sem nome;-3.0549225;-60.0266858;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097635
+OSM9249097636;Parada sem nome;-3.0549145;-60.028043;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097636
+OSM9249097637;Parada sem nome;-3.0550538;-60.0277158;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097637
+OSM9249097638;Parada sem nome;-3.0550564;-60.0291561;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097638
+OSM9249097639;Parada sem nome;-3.0549011;-60.0300252;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097639
+OSM9249097640;Parada sem nome;-3.0549198;-60.0317713;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097640
+OSM9249097641;Parada sem nome;-3.055043;-60.0319698;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097641
+OSM9249097642;Parada sem nome;-3.0552359;-60.0322139;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097642
+OSM9249097643;Parada sem nome;-3.0560448;-60.0328844;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097643
+OSM9249097644;Parada sem nome;-3.0556028;-60.0327449;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097644
+OSM9249097645;Parada sem nome;-3.0541967;-60.0328576;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097645
+OSM9249097646;Parada sem nome;-3.0543708;-60.0327288;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097646
+OSM9249097647;Parada sem nome;-3.0529271;-60.0328549;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097647
+OSM9249097648;Parada sem nome;-3.0527021;-60.0327315;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097648
+OSM9249097649;Parada sem nome;-3.0541324;-60.0254118;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097649
+OSM9249097650;Parada sem nome;-3.0571322;-60.0322769;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097650
+OSM9249097651;Parada sem nome;-3.0569608;-60.0321747;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097651
+OSM9249097652;Parada sem nome;-3.058537;-60.0323761;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097652
+OSM9249097653;Parada sem nome;-3.0583977;-60.0323024;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097653
+OSM9249097654;Parada sem nome;-3.0592629;-60.0318558;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097654
+OSM9249097655;Parada sem nome;-3.0591745;-60.0313944;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097655
+OSM9249097656;Parada sem nome;-3.0602217;-60.0308768;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097656
+OSM9249097657;Parada sem nome;-3.0602753;-60.0309787;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097657
+OSM9249097658;Parada sem nome;-3.0613855;-60.030909;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097658
+OSM9249097659;Parada sem nome;-3.0615475;-60.030976;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097659
+OSM9249097660;Parada sem nome;-3.0623952;-60.0300641;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097660
+OSM9249097661;Parada sem nome;-3.0622881;-60.0301217;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097661
+OSM9249097662;Parada sem nome;-3.0637558;-60.0293157;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097662
+OSM9249097663;Parada sem nome;-3.0634036;-60.0296322;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097663
+OSM9249097664;Parada sem nome;-3.0631545;-60.0310632;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097664
+OSM9249097665;Parada sem nome;-3.0628814;-60.0326631;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097665
+OSM9249097666;Parada sem nome;-3.0631291;-60.0326403;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097666
+OSM9249097667;Parada sem nome;-3.0642098;-60.0306421;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 9249097667
+OSM10258074603;Plataforma da feira do Coroado;-3.0843299;-59.9805978;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 10258074603
+OSM11244222437;Parada sem nome;-3.0077188;-59.9391896;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 11244222437
+OSM12194565045;Temrinal 7 - Tarumã;-2.9930876;-60.0309448;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 12194565045
+OSM12194565098;Temrinal 7 - Tarumã;-2.9932423;-60.0310634;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 12194565098
+OSM12194565303;Temrinal 7 - Tarumã;-2.9934051;-60.0311847;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 12194565303
+OSM12202881006;Rua Otavio Cabral, 140;-3.0988953;-59.9891644;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 12202881006
+OSM12537376650;Parada sem nome;-3.0891639;-60.0404923;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 12537376650
+OSM12537376651;Rua Paxiúba 01;-3.091098;-60.0386072;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 12537376651
+OSM12757208414;Parada de Ônibus - Av Humberto Calderaro 03;-3.1020872;-60.0097979;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 12757208414
+OSM12805988873;Parada sem nome;-3.1074402;-60.0539632;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 12805988873
+OSM12806036482;Parada sem nome;-3.1080617;-60.0573886;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 12806036482
+OSM12806052614;Parada sem nome;-3.1091597;-60.0589446;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 12806052614
+OSM12806054514;Parada sem nome;-3.1092557;-60.0592629;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 12806054514
+OSM12812096768;Parada sem nome;-3.0308835;-59.9549747;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 12812096768
+OSM12812170612;Parada sem nome;-3.0324959;-59.9551579;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 12812170612
+OSM12851286401;Av. Pedro Teixeira 04;-3.0880563;-60.038196;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 12851286401
+OSM12877055501;Ponto de Ônibus;-3.0971822;-60.0031782;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 12877055501
+OSM13698293515;Parada sem nome;-3.0609998;-60.0680565;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 13698293515
+OSM13698293516;Parada sem nome;-3.0612388;-60.0680575;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 13698293516
+OSM13698293517;Parada sem nome;-3.0620282;-60.0661734;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 13698293517
+OSM13698293518;Parada sem nome;-3.0631974;-60.0653937;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 13698293518
+OSM13698293519;Parada sem nome;-3.0656293;-60.063901;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 13698293519
+OSM13698293520;Parada sem nome;-3.0660356;-60.0636076;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 13698293520
+OSM13698483848;Parada sem nome;-3.0632703;-60.0735967;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 13698483848
+OSM13698483849;Parada sem nome;-3.063505;-60.073506;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 13698483849
+OSM13698503501;Parada sem nome;-3.0621136;-60.0712027;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 13698503501
+OSM13698503502;Parada sem nome;-3.0623047;-60.0710449;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 13698503502
+OSM13698503503;Parada sem nome;-3.0606678;-60.07257;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 13698503503
+OSM13698503504;Parada sem nome;-3.0606591;-60.072331;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 13698503504
+OSM13698503505;Parada sem nome;-3.058738;-60.0720366;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 13698503505
+OSM13698503506;Parada sem nome;-3.0579463;-60.0713808;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 13698503506
+OSM13698503507;Parada sem nome;-3.0541478;-60.0717276;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 13698503507
+OSM13698503508;Parada sem nome;-3.0544447;-60.0714391;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 13698503508
+OSM14320273801;Rua Padre Agostinho Martin 07;-3.1134334;-60.0522931;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 14320273801
+OSM14320277001;Rua Padre Agostinho Martin 70C;-3.1134406;-60.0523207;;ponto_de_onibus;OpenStreetMap;;referencial_pendente_conferencia;"Importado do OSM; conferir posição.";;;referencial;OSM node 14320277001

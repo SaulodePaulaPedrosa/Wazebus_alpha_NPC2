@@ -1,0 +1,25 @@
+﻿id_linha;descricao_referencia;fonte;ponto_de_atendimento_identificado;status
+002;Interbairros 2 - Coroado - Parque 10 - Alvorada - Terminal 1;Moovit (referência secundária);Terminal Matriz - Plataforma Azul (Leste);referencia_de_atendimento_no_terminal
+011;Vivenda Verde - Rodoanel - Terminal 1 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Turquesa (Oeste);referencia_de_atendimento_no_terminal
+101;São Raimundo - Glória - Terminal 1 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Turquesa (Oeste);referencia_de_atendimento_no_terminal
+110;Compensa (Via Av. Brasil) - Centro - Terminal 2;Moovit (referência secundária);Terminal Matriz - Plataforma Turquesa (Oeste);referencia_de_atendimento_no_terminal
+111;Santo Antônio - Terminal 1 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Turquesa (Oeste);referencia_de_atendimento_no_terminal
+112;Santo Antônio - Aparecida - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Turquesa (Oeste);referencia_de_atendimento_no_terminal
+306;Campos Salles - Aeroporto - Terminal 1 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Amarela I (Norte);referencia_de_atendimento_no_terminal
+315;Santa Etelvina - Av. Djalma Batista - Terminal 1 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Amarela I (Norte);referencia_de_atendimento_no_terminal
+319;Conjuntos João Paulo 2 e Renato Souza Pinto - Terminal 1 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Amarela I (Norte);referencia_de_atendimento_no_terminal
+320;União da Vitória - Terminal 1 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Amarela I (Norte);referencia_de_atendimento_no_terminal
+324;Parque São Pedro - Terminal 1 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Amarela I (Norte);referencia_de_atendimento_no_terminal
+340;Terminal 7 - Av. Torquato Tapajós - Terminal 1 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Amarela II (Norte);referencia_de_atendimento_no_terminal
+357;Residencial Viver Melhor - Av. das Flores - Terminais 3 e 1 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Amarela II (Norte);referencia_de_atendimento_no_terminal
+403;Comunidade União - Terminal 2 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Laranja (Centro-Sul);referencia_de_atendimento_no_terminal
+427;Conjunto Rio Maracanã - Eldorado - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Laranja (Centro-Sul);referencia_de_atendimento_no_terminal
+457;Terminal 3 - Águas Claras - Terminal 2 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Laranja (Centro-Sul);referencia_de_atendimento_no_terminal
+502;Parque do Idoso - Terminal 1 - Centro - Terminal 2;Moovit (referência secundária);Terminal Matriz - Plataforma Laranja (Centro-Sul);referencia_de_atendimento_no_terminal
+507;Jardim Paulista - Terminal 2 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Laranja (Centro-Sul);referencia_de_atendimento_no_terminal
+515;Coroado - Terminal 2 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Azul (Leste);referencia_de_atendimento_no_terminal
+517;Ouro Verde - Terminal 2 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Azul (Leste);referencia_de_atendimento_no_terminal
+535;Armando Mendes - Av. Silves - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Azul (Leste);referencia_de_atendimento_no_terminal
+540;Ouro Verde - Terminal 1 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Azul (Leste);referencia_de_atendimento_no_terminal
+461;Parque das Garças - Terminal 2 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Amarela II (Norte);referencia_de_atendimento_no_terminal
+640;Terminais 4, 3 e 1 - Centro;Moovit (referência secundária);Terminal Matriz - Plataforma Amarela II (Norte);referencia_de_atendimento_no_terminal
